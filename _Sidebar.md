@@ -18,6 +18,6 @@
 
 * [体验地址](https://amigo.ele.me)  
 
-* [简介](https://github.com/eleme/Amigo/wiki/%E6%A3%80%E6%9F%A5%E8%A1%A5%E4%B8%81%E5%8C%85)  
+* [简介](https://github.com/eleme/Amigo/wiki/%E5%B9%B3%E5%8F%B0%E7%AE%80%E4%BB%8B)  
 
-* [FAQ](https://github.com/eleme/Amigo/wiki/%E6%A3%80%E6%9F%A5%E8%A1%A5%E4%B8%81%E5%8C%85)  
+* [FAQ](https://github.com/eleme/Amigo/wiki/FAQ)  
